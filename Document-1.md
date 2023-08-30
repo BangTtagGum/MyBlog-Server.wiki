@@ -1,4 +1,4 @@
-###Document1
+### Document1
 ---
 * [Home](https://github.com/BangTtagGum/MyBlog-Server/wiki)
 ### HELLO
@@ -7,5 +7,5 @@
 
 #### Documents
 
-* [Documents2] (https://github.com/BangTtagGum/MyBlog-Server/wiki/Document-2)
+* [Documents2](https://github.com/BangTtagGum/MyBlog-Server/wiki/Document-2)
 
